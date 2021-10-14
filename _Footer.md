@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F21T07/CMPUT-301/blob/main/Habit%20CRC%20Cards.pdf)
+![](https://github.com/CMPUT301F21T07/CMPUT-301/blob/main/Habit%20CRC%20Cards%20(1).jpeg)
