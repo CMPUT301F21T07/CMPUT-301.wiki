@@ -1,2 +1,1 @@
-
-![](file:///C:/Users/%D1%82%D0%B5%D1%85%D0%BD/Downloads/Habit%20CRC%20Cards.pdf)
+![](https://github.com/CMPUT301F21T07/CMPUT-301/blob/baf1a160cb045b9dbaebe6d7dcaeda7f1d42b0b2/Habit%20CRC%20Cards.pdf)
