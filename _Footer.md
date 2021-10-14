@@ -1,0 +1,1 @@
+![](file:///C:/Users/ivans/Documents/university_3/CMPUT_301/Habit%20CRC%20Cards.jpeg)
