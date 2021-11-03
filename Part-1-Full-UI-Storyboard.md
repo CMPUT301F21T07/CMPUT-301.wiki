@@ -1,1 +1,1 @@
-doc/Full UI Storyboard.png
+![](https://github.com/CMPUT301F21T07/CMPUT-301/blob/main/doc/Full%20UI%20Storyboard.png)
