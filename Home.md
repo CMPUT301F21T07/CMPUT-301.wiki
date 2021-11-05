@@ -19,6 +19,4 @@
 * [User Stories](https://github.com/CMPUT301F21T07/CMPUT-301/projects/1)
 * [UML](https://github.com/CMPUT301F21T07/CMPUT-301/blob/main/doc/Habit%20UML.jpeg)
 
-# External Resources Used
 
-* ------
