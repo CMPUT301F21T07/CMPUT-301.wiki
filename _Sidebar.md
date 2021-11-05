@@ -8,3 +8,4 @@
 * [CRC Cards](https://github.com/CMPUT301F21T07/CMPUT-301/wiki/Part-1-CRC-cards)
 * [UI Storyboard and Interface](https://github.com/CMPUT301F21T07/CMPUT-301/wiki/Part-1-Full-UI-Storyboard)
 * [User Stories](https://github.com/CMPUT301F21T07/CMPUT-301/projects/1)
+* [UML](https://github.com/CMPUT301F21T07/CMPUT-301/blob/main/doc/Habit%20UML.jpeg)
