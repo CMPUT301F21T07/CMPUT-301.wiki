@@ -11,6 +11,11 @@
 | Jackie Hu     | yhu2          | Jackie-Who    |
 | Shrey Mandol  | mandol        | Shrey2809     |
 
+# Bi-weekly sprints (After Project Halfway Point)
+* [November 16th](https://github.com/CMPUT301F21T07/CMPUT-301/discussions/60)
+* [November 20th](https://github.com/CMPUT301F21T07/CMPUT-301/discussions/72)
+* [November 23rd](https://github.com/CMPUT301F21T07/CMPUT-301/discussions/82)
+
 # Project Documentation
 
 * [CRC Cards](https://github.com/CMPUT301F21T07/CMPUT-301/wiki/Part-1-CRC-cards)
