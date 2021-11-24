@@ -9,8 +9,8 @@
 | Yerbol Smailov| smailov       | yerbold       |
 | Penelope Chen | yanzhu1       | pen-ualberta  |
 | Sagan Girod   | lgirod        | AMooseAteSagan|
-| Jackie Hu     | yhu2          | Jackie-Who    |
 | Shrey Mandol  | mandol        | Shrey2809     |
+| Jackie Hu     | yhu2          | Jackie-Who    | REMOVED FROM GROUP
 
 # Bi-weekly sprints (After Project Halfway Point)
 * [November 16th](https://github.com/CMPUT301F21T07/CMPUT-301/discussions/60)
