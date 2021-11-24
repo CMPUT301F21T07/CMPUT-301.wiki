@@ -10,7 +10,7 @@
 * [User Stories](https://github.com/CMPUT301F21T07/CMPUT-301/projects/1)
 * [UML](https://github.com/CMPUT301F21T07/CMPUT-301/blob/main/doc/Habit%20UML.jpeg)
 
-**Bi-weekly sprints (Started keeping track after Part 3**
+**Bi-weekly sprints (After Project Halfway Point)
 * [November 16th](https://github.com/CMPUT301F21T07/CMPUT-301/discussions/60)
 * [November 20th](https://github.com/CMPUT301F21T07/CMPUT-301/discussions/72)
 * [November 23rd](https://github.com/CMPUT301F21T07/CMPUT-301/discussions/82)
