@@ -1,5 +1,6 @@
-# Project + Project Description
+# Project Description & Task Board
 * [Project Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=5607055)
+* [Project Task Board](https://github.com/CMPUT301F21T07/CMPUT-301/projects/2)
 
 # Team Members
 | Name          | CCID          | Username      |
